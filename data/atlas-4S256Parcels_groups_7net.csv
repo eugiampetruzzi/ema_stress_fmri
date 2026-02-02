@@ -1,0 +1,113 @@
+index,label,label_7network,network_label,yeo_component ,x_mni,y_mni,z_mni,anatomical_label,n_vox,hypothesis,reason_excluded
+47,LH_SalVentAttn_FrOperIns_1,7Networks_LH_SalVentAttn_FrOperIns_1,SalVentAttn,frontal operculum insula,-40.276315789473700,-3.4894736842105400,-3.8921052631579000,FrOp/AI,760,salience,
+48,LH_SalVentAttn_FrOperIns_2,7Networks_LH_SalVentAttn_FrOperIns_2,SalVentAttn,frontal operculum insula,-34.82941176470590,20.821568627451000,4.433333333333340,FrOp/AI,510,salience,
+49,LH_SalVentAttn_FrOperIns_3,7Networks_LH_SalVentAttn_FrOperIns_3,SalVentAttn,frontal operculum insula,-39.94654088050310,0.9968553459119390,11.45597484276730,FrOp/AI,318,salience,
+50,LH_SalVentAttn_FrOperIns_4,7Networks_LH_SalVentAttn_FrOperIns_4,SalVentAttn,frontal operculum insula,-52.62062256809340,8.904669260700390,10.406614785992200,FrOp/AI,514,salience,
+152,RH_SalVentAttn_FrOperIns_1,7Networks_RH_SalVentAttn_FrOperIns_1,SalVentAttn,frontal operculum insula,40.58900523560210,6.301047120418840,-16.28534031413610,FrOp/AI,382,salience,
+153,RH_SalVentAttn_FrOperIns_2,7Networks_RH_SalVentAttn_FrOperIns_2,SalVentAttn,frontal operculum insula,46.3610763454318,-2.464956195244040,-5.043178973717150,FrOp/AI,799,salience,
+154,RH_SalVentAttn_FrOperIns_3,7Networks_RH_SalVentAttn_FrOperIns_3,SalVentAttn,frontal operculum insula,35.7290076335878,24.125954198473300,4.207379134860050,FrOp/AI,393,salience,
+155,RH_SalVentAttn_FrOperIns_4,7Networks_RH_SalVentAttn_FrOperIns_4,SalVentAttn,frontal operculum insula,43.48584428715880,6.947927199191100,3.722446916076850,FrOp/AI,989,salience,
+55,LH_Limbic_OFC_1,7Networks_LH_Limbic_OFC_1,Limbic,orbital frontal cortex,-24.61806797853310,22.537567084078700,-21.19051878354200,OFC,559,salience,
+56,LH_Limbic_OFC_2,7Networks_LH_Limbic_OFC_2,Limbic,orbital frontal cortex,-10.308391608391600,35.80489510489510,-21.915384615384600,OFC,1430,salience,
+159,RH_Limbic_OFC_1,7Networks_RH_Limbic_OFC_1,Limbic,orbital frontal cortex,11.343225083986600,39.0565509518477,-22.961366181411000,OFC,893,salience,
+160,RH_Limbic_OFC_2,7Networks_RH_Limbic_OFC_2,Limbic,orbital frontal cortex,27.765335235378000,22.507132667617700,-20.482881597717500,OFC,701,salience,
+161,RH_Limbic_OFC_3,7Networks_RH_Limbic_OFC_3,Limbic,orbital frontal cortex,14.354144805876200,65.71196222455400,-7.922875131164740,OFC,953,salience,
+83,LH_Default_PFC_1,7Networks_LH_Default_PFC_1,Default,prefrontal cortex,-35.86624203821660,20.79617834394900,-13.802547770700600,vlPFC,628,regulatory,
+84,LH_Default_PFC_2,7Networks_LH_Default_PFC_2,Default,prefrontal cortex,-6.230639730639740,35.863636363636400,-11.021885521885500,vmPFC,594,regulatory,
+85,LH_Default_PFC_3,7Networks_LH_Default_PFC_3,Default,prefrontal cortex,-47.25757575757580,31.21428571428570,-8.452380952380950,vlPFC,462,regulatory,
+86,LH_Default_PFC_4,7Networks_LH_Default_PFC_4,Default,prefrontal cortex,-14.059561128526700,63.70532915360500,-6.310344827586210,vmPFC,1276,regulatory,
+87,LH_Default_PFC_5,7Networks_LH_Default_PFC_5,Default,prefrontal cortex,-53.008083140877600,22.756351039261000,7.57621247113164,dlPFC,866,regulatory,
+88,LH_Default_PFC_6,7Networks_LH_Default_PFC_6,Default,prefrontal cortex,-7.1730245231607600,44.971389645776600,7.241144414168940,dmPFC,734,regulatory,
+89,LH_Default_PFC_7,7Networks_LH_Default_PFC_7,Default,prefrontal cortex,-9.441704035874440,59.02466367713000,20.82914798206280,dlPFC,1115,regulatory,
+90,LH_Default_PFC_8,7Networks_LH_Default_PFC_8,Default,prefrontal cortex,-6.186028257456830,30.57378335949760,24.7276295133438,dmPFC,637,regulatory,
+91,LH_Default_PFC_9,7Networks_LH_Default_PFC_9,Default,prefrontal cortex,-12.07826649417850,46.41073738680470,46.669469598965100,dlPFC,773,regulatory,
+92,LH_Default_PFC_10,7Networks_LH_Default_PFC_10,Default,prefrontal cortex,-4.094164456233420,32.767904509283800,44.71485411140580,dmPFC,754,regulatory,
+93,LH_Default_PFC_11,7Networks_LH_Default_PFC_11,Default,prefrontal cortex,-41.46793002915450,19.534985422740500,50.138483965014600,dlPFC,686,regulatory,
+94,LH_Default_PFC_12,7Networks_LH_Default_PFC_12,Default,prefrontal cortex,-25.163934426229500,25.76229508196720,49.31147540983610,dlPFC,976,regulatory,
+95,LH_Default_PFC_13,7Networks_LH_Default_PFC_13,Default,prefrontal cortex,-10.259162303664900,16.492146596858600,65.15183246073300,dmPFC,764,regulatory,
+190,RH_Default_PFCv_1,7Networks_RH_Default_PFCv_1,Default,ventral prefrontal cortex,51.18174204355110,28.304020100502500,-0.8082077051926290,vlPFC,1194,regulatory,
+191,RH_Default_PFCdPFCm_1,7Networks_RH_Default_PFCdPFCm_1,Default,dorsal medial prefrontal cortex,4.399151743638070,37.48114985862400,-14.98444863336480,vmPFC,1061,regulatory,
+192,RH_Default_PFCdPFCm_2,7Networks_RH_Default_PFCdPFCm_2,Default,dorsal medial prefrontal cortex,7.493231810490700,42.278341793570200,3.3849407783418,dmPFC,591,regulatory,
+193,RH_Default_PFCdPFCm_3,7Networks_RH_Default_PFCdPFCm_3,Default,dorsal medial prefrontal cortex,5.311023622047240,29.29527559055120,15.326771653543300,dmPFC,127,regulatory,
+194,RH_Default_PFCdPFCm_4,7Networks_RH_Default_PFCdPFCm_4,Default,dorsal medial prefrontal cortex,8.399803536345770,57.95186640471510,19.412246234446600,dmPFC,1527,regulatory,
+195,RH_Default_PFCdPFCm_5,7Networks_RH_Default_PFCdPFCm_5,Default,dorsal medial prefrontal cortex,14.831937172774900,46.4068062827225,45.25916230366490,dmPFC,955,regulatory,
+196,RH_Default_PFCdPFCm_6,7Networks_RH_Default_PFCdPFCm_6,Default,dorsal medial prefrontal cortex,28.12199312714780,30.26632302405500,43.819587628866000,dlPFC,582,regulatory,
+197,RH_Default_PFCdPFCm_7,7Networks_RH_Default_PFCdPFCm_7,Default,dorsal medial prefrontal cortex,22.908730158730200,24.765873015873000,53.8452380952381,dlPFC,504,regulatory,
+66,LH_Cont_PFCl_1,7Networks_LH_Cont_PFCl_1,Cont,lateral prefrontal cortex,-43.62992700729930,49.99635036496350,-6.631386861313870,vlPFC,685,regulatory,
+67,LH_Cont_PFCl_2,7Networks_LH_Cont_PFCl_2,Cont,lateral prefrontal cortex,-29.18509615384620,58.55769230769230,7.509615384615390,dlPFC,832,regulatory,
+68,LH_Cont_PFCl_3,7Networks_LH_Cont_PFCl_3,Cont,lateral prefrontal cortex,-43.49343544857770,40.286287381473400,16.621808898614100,dlPFC,1371,regulatory,
+69,LH_Cont_PFCl_4,7Networks_LH_Cont_PFCl_4,Cont,lateral prefrontal cortex,-45.96498277841560,20.283008036739400,27.84902411021810,dlPFC,871,regulatory,
+70,LH_Cont_PFCl_5,7Networks_LH_Cont_PFCl_5,Cont,lateral prefrontal cortex,-44.24777448071220,6.764094955489610,44.06973293768550,dlPFC,674,regulatory,
+169,RH_Cont_PFCv_1,7Networks_RH_Cont_PFCv_1,Cont,ventral prefrontal cortex,33.48387096774190,21.467741935483900,-9.387096774193550,vlPFC,248,regulatory,
+170,RH_Cont_PFCl_1,7Networks_RH_Cont_PFCl_1,Cont,lateral prefrontal cortex,34.91966893865630,47.124148003894800,-14.24683544303800,vlPFC,1027,regulatory,
+171,RH_Cont_PFCl_2,7Networks_RH_Cont_PFCl_2,Cont,lateral prefrontal cortex,29.377739331026500,59.43540945790080,4.787197231833920,dlPFC,867,regulatory,
+172,RH_Cont_PFCl_3,7Networks_RH_Cont_PFCl_3,Cont,lateral prefrontal cortex,43.30366056572380,45.94425956738770,9.475041597337760,dlPFC,1202,regulatory,
+173,RH_Cont_PFCl_4,7Networks_RH_Cont_PFCl_4,Cont,lateral prefrontal cortex,45.75817555938040,23.22117039586920,26.040447504302900,dlPFC,1162,regulatory,
+174,RH_Cont_PFCl_5,7Networks_RH_Cont_PFCl_5,Cont,lateral prefrontal cortex,29.88383838383840,48.63314967860420,27.50734618916440,dlPFC,1089,regulatory,
+175,RH_Cont_PFCl_6,7Networks_RH_Cont_PFCl_6,Cont,lateral prefrontal cortex,40.61411992263060,33.22147001934240,38.339458413926500,dlPFC,517,regulatory,
+176,RH_Cont_PFCl_7,7Networks_RH_Cont_PFCl_7,Cont,lateral prefrontal cortex,42.19250210615000,14.360994102780100,50.31044650379110,dlPFC,1187,regulatory,
+244,LH_Amygdala,N/A,N/A,N/A,-23.78338762214980,-4.356677524429960,-20.43485342019540,,307,N/A,N/A
+246,RH_Amygdala,N/A,N/A,N/A,23.34569732937690,-3.413946587537080,-20.363501483679500,,337,N/A,N/A
+44,LH_SalVentAttn_ParOper_1,7Networks_LH_SalVentAttn_ParOper_1,SalVentAttn,,-57.287479406919300,-40.63509060955520,20.98270181219110,,607,,parietal operculum
+45,LH_SalVentAttn_ParOper_2,7Networks_LH_SalVentAttn_ParOper_2,SalVentAttn,,-62.6951951951952,-26.049549549549600,28.866366366366400,,666,,parietal operculum
+46,LH_SalVentAttn_ParOper_3,7Networks_LH_SalVentAttn_ParOper_3,SalVentAttn,,-61.55263157894740,-40.55263157894740,36.74812030075190,,532,,parietal operculum
+51,LH_SalVentAttn_PFCl_1,7Networks_LH_SalVentAttn_PFCl_1,SalVentAttn,,-30.272269558481800,43.73082881487220,31.40085205267240,,1291,,lateral prefrontal cortex
+52,LH_SalVentAttn_Med_1,7Networks_LH_SalVentAttn_Med_1,SalVentAttn,,-6.292019347037480,9.558041112454650,42.47944377267230,,827,,medial
+53,LH_SalVentAttn_Med_2,7Networks_LH_SalVentAttn_Med_2,SalVentAttn,,-11.29820627802690,-35.860239162929700,47.75112107623320,,669,,medial
+54,LH_SalVentAttn_Med_3,7Networks_LH_SalVentAttn_Med_3,SalVentAttn,,-6.562157221206580,-3.7687385740402100,66.78702010968920,,547,,medial
+148,RH_SalVentAttn_TempOccPar_1,7Networks_RH_SalVentAttn_TempOccPar_1,SalVentAttn,,56.78517110266160,-45.617870722433500,9.90304182509506,,526,,temporal occipital parietal
+149,RH_SalVentAttn_TempOccPar_2,7Networks_RH_SalVentAttn_TempOccPar_2,SalVentAttn,,60.37441860465120,-39.38372093023260,17.020930232558100,,430,,temporal occipital parietal
+150,RH_SalVentAttn_TempOccPar_3,7Networks_RH_SalVentAttn_TempOccPar_3,SalVentAttn,,60.64486921529180,-27.01509054325960,28.30482897384310,,994,,temporal occipital parietal
+151,RH_SalVentAttn_PrC_1,7Networks_RH_SalVentAttn_PrC_1,SalVentAttn,,51.172055427251700,3.8926096997690500,41.43533487297920,,433,,precentral
+156,RH_SalVentAttn_Med_1,7Networks_RH_SalVentAttn_Med_1,SalVentAttn,,6.979274611398960,8.551813471502580,42.14248704663210,,772,,medial
+157,RH_SalVentAttn_Med_2,7Networks_RH_SalVentAttn_Med_2,SalVentAttn,,10.170846394984300,-36.53134796238240,48.4435736677116,,638,,medial
+158,RH_SalVentAttn_Med_3,7Networks_RH_SalVentAttn_Med_3,SalVentAttn,,8.346953937592870,3.550520059435370,67.59212481426450,,673,,medial
+57,LH_Limbic_TempPole_1,7Networks_LH_Limbic_TempPole_1,Limbic,,-30.610996916752300,-5.6510791366906500,-40.05601233299080,,973,,temporal pole
+58,LH_Limbic_TempPole_2,7Networks_LH_Limbic_TempPole_2,Limbic,,-46.78,-20.107619047619100,-31.844761904761900,,1050,,temporal pole
+59,LH_Limbic_TempPole_3,7Networks_LH_Limbic_TempPole_3,Limbic,,-28.10526315789470,9.99342105263159,-35.12171052631580,,608,,temporal pole
+60,LH_Limbic_TempPole_4,7Networks_LH_Limbic_TempPole_4,Limbic,,-43.58515815085160,8.653284671532850,-19.989051094890500,,411,,temporal pole
+162,RH_Limbic_TempPole_1,7Networks_RH_Limbic_TempPole_1,Limbic,,29.04969217238350,8.488566402814430,-39.12269129287600,,1137,,temporal pole
+163,RH_Limbic_TempPole_2,7Networks_RH_Limbic_TempPole_2,Limbic,,46.30298013245030,-12.367549668874200,-36.90562913907290,,1208,,temporal pole
+164,RH_Limbic_TempPole_3,7Networks_RH_Limbic_TempPole_3,Limbic,,24.379159369527100,-11.515761821366000,-32.4614711033275,,571,,temporal pole
+74,LH_Default_Temp_1,7Networks_LH_Default_Temp_1,Default,,-48.07678177810430,8.44783247612051,-33.86811168258630,,1361,,temporal
+75,LH_Default_Temp_2,7Networks_LH_Default_Temp_2,Default,,-62.101485148514900,-18.774752475247500,-23.334158415841600,,808,,temporal
+76,LH_Default_Temp_3,7Networks_LH_Default_Temp_3,Default,,-57.946516192345400,-5.610893032384700,-12.590284592738000,,1019,,temporal
+77,LH_Default_Temp_4,7Networks_LH_Default_Temp_4,Default,,-59.53464755077660,-30.56690561529270,-3.9384707287933100,,837,,temporal
+78,LH_Default_Temp_5,7Networks_LH_Default_Temp_5,Default,,-59.57962529274010,-42.19086651053860,7.322014051522250,,854,,temporal
+79,LH_Default_Par_1,7Networks_LH_Default_Par_1,Default,,-49.39007092198580,-58.55319148936170,17.475177304964500,,564,,parietal
+80,LH_Default_Par_2,7Networks_LH_Default_Par_2,Default,,-39.57333333333330,-81.58333333333330,31.180000000000000,,600,,parietal
+81,LH_Default_Par_3,7Networks_LH_Default_Par_3,Default,,-58.1271186440678,-55.45338983050850,28.194915254237300,,472,,parietal
+82,LH_Default_Par_4,7Networks_LH_Default_Par_4,Default,,-46.90692640692640,-67.60303030303030,37.56060606060610,,1155,,parietal
+96,LH_Default_pCunPCC_1,7Networks_LH_Default_pCunPCC_1,Default,,-11.874581939799300,-56.05852842809370,13.797658862876200,,598,,precuneus posterior cingulate cortex
+97,LH_Default_pCunPCC_2,7Networks_LH_Default_pCunPCC_2,Default,,-5.935684647302910,-55.50138312586450,28.072614107883800,,723,,precuneus posterior cingulate cortex
+98,LH_Default_pCunPCC_3,7Networks_LH_Default_pCunPCC_3,Default,,-4.5391304347826100,-30.28695652173910,37.530434782608700,,460,,precuneus posterior cingulate cortex
+99,LH_Default_pCunPCC_4,7Networks_LH_Default_pCunPCC_4,Default,,-6.923452768729650,-55.24592833876220,43.09934853420200,,614,,precuneus posterior cingulate cortex
+100,LH_Default_PHC_1,7Networks_LH_Default_PHC_1,Default,,-26.68673883626520,-31.58254397834910,-18.13464140730720,,739,,parahippocampal cortex
+182,RH_Default_Par_1,7Networks_RH_Default_Par_1,Default,,46.68554216867470,-71.3144578313253,28.25662650602410,,830,,parietal
+183,RH_Default_Par_2,7Networks_RH_Default_Par_2,Default,,54.16176470588240,-51.29621848739500,29.140756302521000,,952,,parietal
+184,RH_Default_Par_3,7Networks_RH_Default_Par_3,Default,,50.98517520215630,-60.29514824797840,44.602425876010800,,742,,parietal
+185,RH_Default_Temp_1,7Networks_RH_Default_Temp_1,Default,,46.55982905982910,13.30854700854700,-31.635042735042700,,1170,,temporal
+186,RH_Default_Temp_2,7Networks_RH_Default_Temp_2,Default,,60.65175718849840,-12.712460063897800,-22.557507987220400,,1252,,temporal
+187,RH_Default_Temp_3,7Networks_RH_Default_Temp_3,Default,,54.75123152709360,-5.7955665024630600,-10.874384236453200,,812,,temporal
+188,RH_Default_Temp_4,7Networks_RH_Default_Temp_4,Default,,62.75367647058820,-27.205882352941200,-5.955882352941170,,544,,temporal
+189,RH_Default_Temp_5,7Networks_RH_Default_Temp_5,Default,,52.255102040816300,-31.5,1.6591836734693900,,490,,temporal
+198,RH_Default_pCunPCC_1,7Networks_RH_Default_pCunPCC_1,Default,,12.378787878787900,-54.56818181818180,15.48863636363640,,528,,precuneus posterior cingulate cortex
+199,RH_Default_pCunPCC_2,7Networks_RH_Default_pCunPCC_2,Default,,6.170833333333330,-48.868750000000000,31.454166666666700,,960,,precuneus posterior cingulate cortex
+200,RH_Default_pCunPCC_3,7Networks_RH_Default_pCunPCC_3,Default,,6.067612687813030,-59.050918196995000,45.4432387312187,,599,,precuneus posterior cingulate cortex
+180,RH_Cont_PFCmp_1,7Networks_RH_Cont_PFCmp_1,Cont,,6.771364317841080,30.567466266866600,28.45352323838080,,667,,medial posterior prefrontal cortex
+181,RH_Cont_PFCmp_2,7Networks_RH_Cont_PFCmp_2,Cont,,7.220876585928490,26.233564013840800,55.66147635524800,,867,,medial posterior prefrontal cortex
+61,LH_Cont_Par_1,7Networks_LH_Cont_Par_1,Cont,,-54.56926406926410,-52.413419913419900,46.81601731601730,,462,,parietal
+62,LH_Cont_Par_2,7Networks_LH_Cont_Par_2,Cont,,-36.6953125,-62.84635416666670,48.28125,,768,,parietal
+63,LH_Cont_Par_3,7Networks_LH_Cont_Par_3,Cont,,-47.23903966597080,-42.207724425887300,47.3705636743215,,479,,parietal
+64,LH_Cont_Temp_1,7Networks_LH_Cont_Temp_1,Cont,,-62.37206266318540,-42.62532637075720,-14.11879895561360,,766,,temporal
+65,LH_Cont_OFC_1,7Networks_LH_Cont_OFC_1,Cont,,-33.418544194107500,43.208838821490500,-14.943674176776400,,577,,orbital frontal cortex
+71,LH_Cont_pCun_1,7Networks_LH_Cont_pCun_1,Cont,,-10.35074626865670,-74.09701492537310,38.26119402985070,,536,,precuneus
+72,LH_Cont_Cing_1,7Networks_LH_Cont_Cing_1,Cont,,-5.355932203389830,-28.94915254237290,27.805084745762700,,236,,cingulate
+73,LH_Cont_Cing_2,7Networks_LH_Cont_Cing_2,Cont,,-3.692771084337350,4.090361445783150,30.114457831325300,,166,,cingulate
+165,RH_Cont_Par_1,7Networks_RH_Cont_Par_1,Cont,,62.24774774774780,-37.8018018018018,38.81081081081080,,444,,parietal
+166,RH_Cont_Par_2,7Networks_RH_Cont_Par_2,Cont,,52.49383983572900,-43.14476386036960,49.63141683778240,,487,,parietal
+167,RH_Cont_Par_3,7Networks_RH_Cont_Par_3,Cont,,37.319225251076000,-65.0480631276901,47.42252510760400,,697,,parietal
+168,RH_Cont_Temp_1,7Networks_RH_Cont_Temp_1,Cont,,62.581081081081100,-42.02088452088450,-12.492628992629000,,814,,temporal
+177,RH_Cont_pCun_1,7Networks_RH_Cont_pCun_1,Cont,,13.943113772455100,-70.56387225548900,37.04491017964070,,501,,precuneus
+178,RH_Cont_Cing_1,7Networks_RH_Cont_Cing_1,Cont,,4.854107648725220,-26.058073654390900,31.114730878187000,,353,,cingulate
+179,RH_Cont_Cing_2,7Networks_RH_Cont_Cing_2,Cont,,4.36666666666666,2.966666666666670,30.15555555555560,,180,,cingulate
